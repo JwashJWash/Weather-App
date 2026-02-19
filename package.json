@@ -1,0 +1,16 @@
+{
+  "name": "weahter-page",
+  "version": "1.0.0",
+  "description": "Page to display with info pulling from the open metro API",
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "@atombrenner/openmeteo": "^0.2.0",
+    "openmeteo": "^1.2.3"
+  }
+}
