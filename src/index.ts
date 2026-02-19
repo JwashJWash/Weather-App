@@ -1,4 +1,4 @@
-import { fetchWeatherData } from '@atombrenner/openmeteo'
+import { fetchWeatherApi } from "openmeteo";
 
 const params = {
 	latitude: 52.52,
